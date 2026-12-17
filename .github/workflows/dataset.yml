@@ -1,0 +1,26 @@
+name: Exportar dataset de treino
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exportar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - run: python ml/exportar_dataset.py
+        env:
+          SUPABASE_URL: https://c--0b369d32-cd84-46c6-9cbe-5678321d2f54-prod.lovable.cloud
+          SUPABASE_KEY: sb_publishable_kZZkAP2eAg0shw5u4ZlfKA_qAG1CU56
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dataset
+          path: dataset
+          retention-days: 30
