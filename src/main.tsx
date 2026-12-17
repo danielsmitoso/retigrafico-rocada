@@ -1,0 +1,31 @@
+import "./styles.css";
+
+import { QueryClient } from "@tanstack/react-query";
+import { createHashHistory, createRouter, RouterProvider } from "@tanstack/react-router";
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+
+import { routeTree } from "./routeTree.gen";
+
+const queryClient = new QueryClient({ defaultOptions: { queries: { staleTime: 30_000, retry: 1 } } });
+
+// Rotas por "#": funciona no GitHub Pages e offline sem configuração de servidor.
+const router = createRouter({
+  routeTree,
+  history: createHashHistory(),
+  context: { queryClient },
+  defaultPreload: "intent",
+  scrollRestoration: true,
+});
+
+declare module "@tanstack/react-router" {
+  interface Register {
+    router: typeof router;
+  }
+}
+
+createRoot(document.getElementById("app")!).render(
+  <StrictMode>
+    <RouterProvider router={router} />
+  </StrictMode>,
+);
