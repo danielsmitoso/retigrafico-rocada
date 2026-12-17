@@ -1,0 +1,962 @@
+[
+{
+"id": "05248e95-2f45-4189-97f9-8c55d8e4034a",
+"lat": 2,
+"cen": 0,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "2"
+},
+{
+"id": "055291e3-0d2e-4159-9597-e7a03c974893",
+"lat": 0,
+"cen": 3,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "3"
+},
+{
+"id": "0822403b-8d3f-4093-934c-864ceca78491",
+"lat": 3,
+"cen": 2,
+"moitas": true,
+"rod": "MARGINAL",
+"coleta": "3"
+},
+{
+"id": "0aac5158-4bce-495d-be6b-54c67e2617af",
+"lat": 1,
+"cen": 2,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "1"
+},
+{
+"id": "0fb3cc11-d38d-4ed1-a9c5-7364c87f8df4",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "1"
+},
+{
+"id": "133487a6-756f-4f7e-b0e8-2a930815896e",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "3"
+},
+{
+"id": "14159f29-a823-4ad9-af87-8ace06754c45",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "1"
+},
+{
+"id": "14259cdd-a115-413f-aeee-ef5cc4cc88fe",
+"lat": 2,
+"cen": 1,
+"moitas": true,
+"rod": "SP 280",
+"coleta": "1"
+},
+{
+"id": "16681d7a-ab5a-48d1-8009-b3a81ddd043c",
+"lat": 0,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "2"
+},
+{
+"id": "181b63ce-1299-40fc-8b6d-2a058095ec98",
+"lat": 3,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "3"
+},
+{
+"id": "1822e4d5-66b6-4efa-8abe-ef74c01201cd",
+"lat": 0,
+"cen": 1,
+"moitas": false,
+"rod": "348",
+"coleta": "1"
+},
+{
+"id": "1c0138e7-4554-451a-a856-c6a739dd95ce",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "24148805-6fc4-4882-89bf-73d38f0b7999",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "2513bb12-80b7-47d7-9c71-c53062c3d43a",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "348",
+"coleta": "1"
+},
+{
+"id": "27384048-dd67-47cb-9cdc-717ad2d38536",
+"lat": 2,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "2"
+},
+{
+"id": "2a3a8b3e-dd26-4f6e-ae94-97049fc385b4",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "3"
+},
+{
+"id": "33cefd91-a810-42df-a93e-62ae019c5805",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "1"
+},
+{
+"id": "34a6c4e0-10c8-49d3-9791-a89f3bba44b2",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "348",
+"coleta": "1"
+},
+{
+"id": "353df882-8b90-4c72-a9c9-5f5a95679c21",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "1"
+},
+{
+"id": "3a18d45d-8475-4df4-aa6d-1d180cf79320",
+"lat": 2,
+"cen": 3,
+"moitas": true,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "416db25b-cb2d-4351-b0cd-72298afc9eff",
+"lat": 3,
+"cen": 0,
+"moitas": true,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "45a3ddba-4ab4-4791-9c9b-5b5f2e8b97bb",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "1"
+},
+{
+"id": "46580d6d-88ef-4353-bba5-9d96454ab22e",
+"lat": 2,
+"cen": 1,
+"moitas": false,
+"rod": "348",
+"coleta": "1"
+},
+{
+"id": "4696ecf4-f249-4007-81e6-9c4ab50a98ec",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": null
+},
+{
+"id": "471f4b0d-1f67-46f4-8cd7-192c3934d1be",
+"lat": 1,
+"cen": 2,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "3"
+},
+{
+"id": "4ed3ba57-3d4b-42da-b9a8-a1b8c3ab79f0",
+"lat": 2,
+"cen": 0,
+"moitas": true,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "4fa32e22-1fae-4835-a46e-4feeeff6b3d9",
+"lat": 3,
+"cen": 0,
+"moitas": true,
+"rod": "MARGINAL",
+"coleta": "3"
+},
+{
+"id": "54bb695c-3566-4f34-bd25-faa786af1d01",
+"lat": 0,
+"cen": 2,
+"moitas": false,
+"rod": "348",
+"coleta": "2"
+},
+{
+"id": "5607172c-bddf-40de-bb69-8c933feb6aa5",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "1"
+},
+{
+"id": "5742003a-32f3-498b-8d0c-d75464a46fc1",
+"lat": 1,
+"cen": 2,
+"moitas": false,
+"rod": "348",
+"coleta": "1"
+},
+{
+"id": "592cc7e4-6ade-4ecd-903d-91eccf98b230",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "593f292e-6a47-48e4-9e82-362ecc51e703",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "2"
+},
+{
+"id": "5dcb20b4-1534-4737-9c11-3bd85014c6a5",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "3"
+},
+{
+"id": "63cfbd03-6f8b-4958-9b22-b753315b9257",
+"lat": 3,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "2"
+},
+{
+"id": "63e464ab-0e37-4631-9ce5-0235cc37d5ee",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "1"
+},
+{
+"id": "64713640-5d83-4cd3-a937-c3e5b9825550",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "1"
+},
+{
+"id": "66832212-173c-4ba7-8e3a-4cd98bc6c629",
+"lat": 0,
+"cen": 2,
+"moitas": false,
+"rod": "348",
+"coleta": null
+},
+{
+"id": "66e2c8b3-f206-4ce9-9731-9755e2759e73",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "3"
+},
+{
+"id": "677b43a5-b4b4-4287-9573-b768b9e2b1b0",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "2"
+},
+{
+"id": "68920a32-0730-46c2-8005-28ce165ec0d2",
+"lat": 2,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "1"
+},
+{
+"id": "69df6913-d6ce-4d9e-a45b-b17785cb2ff4",
+"lat": 0,
+"cen": 1,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "3"
+},
+{
+"id": "6accc09b-7c54-4010-aea5-4ecf8cab26c3",
+"lat": 3,
+"cen": 3,
+"moitas": true,
+"rod": "SP 280",
+"coleta": "3"
+},
+{
+"id": "6b5c38d5-cae6-4fcb-9e75-59cb243cd9bd",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": null
+},
+{
+"id": "6ccbaa2a-9c04-4ea7-a24f-94ade8e7f846",
+"lat": 2,
+"cen": 1,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "6cf799dc-9c43-414b-b5c1-fe7dbac063f8",
+"lat": 0,
+"cen": 2,
+"moitas": false,
+"rod": "348",
+"coleta": null
+},
+{
+"id": "6ded12a3-0eea-4349-b963-8b60bae401da",
+"lat": 0,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "2"
+},
+{
+"id": "6f9c18ff-1c21-4eb3-a960-356b42031ee6",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "1"
+},
+{
+"id": "6fb5761f-ce1f-4b8b-9d6a-64e3e79b962c",
+"lat": 0,
+"cen": 2,
+"moitas": false,
+"rod": "348",
+"coleta": "2"
+},
+{
+"id": "7580eb60-cbca-4c6c-97c6-98952378c59f",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "3"
+},
+{
+"id": "78480a94-1fcd-443f-aa64-d6d6f6b48557",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "348",
+"coleta": "1"
+},
+{
+"id": "7c8c1908-92b3-4f79-858f-798d954e83de",
+"lat": 0,
+"cen": 1,
+"moitas": false,
+"rod": "348",
+"coleta": "1"
+},
+{
+"id": "7d60309c-c667-49e1-9d1d-bfda93f2648e",
+"lat": 1,
+"cen": 2,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "3"
+},
+{
+"id": "7fe4779b-8c40-459b-8922-19c70c079b0d",
+"lat": 3,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "3"
+},
+{
+"id": "81fd77eb-f13c-41b2-8b70-61b10bdc6258",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "1"
+},
+{
+"id": "827a6e49-3dcc-42d5-8b02-30c2cedb8c0e",
+"lat": 1,
+"cen": 2,
+"moitas": false,
+"rod": "348",
+"coleta": "2"
+},
+{
+"id": "8280b601-4e44-41ad-a26a-f73e009993f5",
+"lat": 1,
+"cen": 3,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "8556302e-bbd0-4f99-a0c8-40aae4062943",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "85750194-8510-4408-a3b9-4142fda4b74f",
+"lat": 2,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "3"
+},
+{
+"id": "85f5d199-38c0-46fd-b42d-f44c35df1509",
+"lat": 2,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "3"
+},
+{
+"id": "8988ef3c-5760-4155-bf14-7474cebf296f",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "2"
+},
+{
+"id": "8a1e63fa-e4e2-47ee-805c-b4d547dd9add",
+"lat": 0,
+"cen": 1,
+"moitas": false,
+"rod": "348",
+"coleta": "1"
+},
+{
+"id": "8ce332c2-5238-4625-8098-cc0acb07b69a",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "3"
+},
+{
+"id": "8d1dd1f9-e4d3-4dc1-b461-d1e9ee045caa",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "2"
+},
+{
+"id": "8ea9e53e-09d3-4ce6-a4db-786e807882ec",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "1"
+},
+{
+"id": "90057298-526b-4bb8-ad18-b24dfca46c89",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "91b047e7-acba-4cf4-aa68-619780f3be2b",
+"lat": 2,
+"cen": 0,
+"moitas": true,
+"rod": "MARGINAL",
+"coleta": "3"
+},
+{
+"id": "9439d9fd-d7bc-4ffa-8e9d-b20e9d0e4b5b",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "2"
+},
+{
+"id": "948a73ae-644c-410a-a9c9-9c0c7129383e",
+"lat": 2,
+"cen": 0,
+"moitas": true,
+"rod": "MARGINAL",
+"coleta": "3"
+},
+{
+"id": "95b5ea03-9041-49bd-bcac-0b979dfc30be",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "1"
+},
+{
+"id": "9b355dd2-9ba1-4a2b-84eb-e9b612cf2b90",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "9d6ed2b9-149c-4576-992e-499ae80835d4",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "1"
+},
+{
+"id": "9e0e9ab2-6f07-4168-baa6-4635e7e209fa",
+"lat": 3,
+"cen": 0,
+"moitas": true,
+"rod": "MARGINAL",
+"coleta": "3"
+},
+{
+"id": "a12f626e-4612-41f6-800b-4e3d640f5091",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "1"
+},
+{
+"id": "a19094fd-dc66-407f-a797-d3d333a40cc2",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "1"
+},
+{
+"id": "a28d3eec-7e27-4e3a-9422-e7a86ab97257",
+"lat": 1,
+"cen": 2,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "1"
+},
+{
+"id": "a2dec5f0-b0a3-4198-b41f-6804a04cea3f",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "2"
+},
+{
+"id": "a34c63a3-36c3-4b6f-949e-6d28e8165209",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "1"
+},
+{
+"id": "a514e0fb-b5e6-4e5b-baca-6a6d7388b013",
+"lat": 2,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "3"
+},
+{
+"id": "a55c088a-a676-4d18-a23d-d81f3ad5bddc",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "2"
+},
+{
+"id": "a687ade7-779f-4b3b-a7e8-627f7e68a71c",
+"lat": 0,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "2"
+},
+{
+"id": "a7cb6723-3dd2-4b1c-a5bc-ddcb93fe172b",
+"lat": 2,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "2"
+},
+{
+"id": "adbd18a5-0e54-4bdf-a6b1-a70dae18932f",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "1"
+},
+{
+"id": "ae208145-54c5-4256-8b2d-3f0550b21efe",
+"lat": 3,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "3"
+},
+{
+"id": "b16d3914-af72-43e9-a22d-ab74600e98b2",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "3"
+},
+{
+"id": "b23a1244-1aa9-4fa8-b015-5aec2f8f5a6b",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "b4b26ee5-be33-4b22-a0aa-6ddd48b65c71",
+"lat": 2,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "2"
+},
+{
+"id": "b572e750-1d09-495d-a75e-913249136abd",
+"lat": 3,
+"cen": 0,
+"moitas": true,
+"rod": "MARGINAL",
+"coleta": "3"
+},
+{
+"id": "b7f41b9f-ed42-48e5-a4e0-ee76dcc0d355",
+"lat": 0,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "1"
+},
+{
+"id": "b98c8df1-1afa-4d55-abf9-5069e58e512b",
+"lat": 0,
+"cen": 2,
+"moitas": false,
+"rod": "348",
+"coleta": "2"
+},
+{
+"id": "bad3d7ef-92d3-4910-842d-b2a150a23594",
+"lat": 1,
+"cen": 3,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "3"
+},
+{
+"id": "bb0aa7df-a503-48d1-8de8-c211c3dad3d6",
+"lat": 3,
+"cen": 2,
+"moitas": true,
+"rod": "MARGINAL",
+"coleta": "3"
+},
+{
+"id": "bcd5fbec-c0d5-4690-b51a-33488d2387e9",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "3"
+},
+{
+"id": "c7f91e88-2c71-4026-9863-8dfb54b01033",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "1"
+},
+{
+"id": "ccadc0b0-deb5-4c8a-be35-a72b18697484",
+"lat": 0,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "2"
+},
+{
+"id": "d2c7137e-581e-4ea1-b11b-e9e11a354b84",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "3"
+},
+{
+"id": "d3acf034-3da2-470a-a942-f64025abaec2",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "1"
+},
+{
+"id": "d45ac443-57b0-4c8c-8131-ddfe46902d13",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "3"
+},
+{
+"id": "d64aabda-8e23-4851-aa2b-d0a61186b6a8",
+"lat": 3,
+"cen": 3,
+"moitas": true,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "d7572f93-e7eb-474a-a9a1-af1e72503cc0",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "3"
+},
+{
+"id": "d8e25d98-03c8-461d-8da4-2233e873e655",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "1"
+},
+{
+"id": "d9a72c9d-3523-4649-8788-f39da5d9c997",
+"lat": 1,
+"cen": 2,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "3"
+},
+{
+"id": "de22b814-86ff-48a0-8511-e7fedd8b7ffb",
+"lat": 3,
+"cen": 2,
+"moitas": true,
+"rod": "MARGINAL",
+"coleta": "3"
+},
+{
+"id": "df29af8f-b266-4113-98d8-49f29bb8ab60",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "3"
+},
+{
+"id": "df446db3-39f6-4bd0-a421-28d47b28ab5b",
+"lat": 0,
+"cen": 1,
+"moitas": false,
+"rod": "348",
+"coleta": "2"
+},
+{
+"id": "e083f2eb-ab7e-4ad1-9c10-049570d53856",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "2"
+},
+{
+"id": "e1c09b96-b2e3-4a89-9c21-2b09eec0e614",
+"lat": 3,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "e2fb19b6-0af1-4c8e-b4b5-b570a058f73a",
+"lat": 1,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "3"
+},
+{
+"id": "e4b6473b-a1bc-45ed-bfe6-a71ca1d8d960",
+"lat": 2,
+"cen": 0,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "1"
+},
+{
+"id": "e8523dda-7e1c-49c1-9fa5-8f5593b635d5",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "3"
+},
+{
+"id": "ea41a3a3-3cfc-4879-893e-8b80a8f3dee3",
+"lat": 0,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "2"
+},
+{
+"id": "eb816e44-0f6c-477e-b166-30b3749b2837",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "edde5cf3-f7a1-4720-92bf-111395dcdfda",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "2"
+},
+{
+"id": "ee61da91-c990-46b8-b4f9-14c9562e689d",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "1"
+},
+{
+"id": "ee660ec2-e9bf-4619-b713-f612acfa3eef",
+"lat": 1,
+"cen": 2,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "1"
+},
+{
+"id": "f0054e70-1219-4d39-9042-c45dd1722bad",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "348",
+"coleta": "2"
+},
+{
+"id": "f092d0f0-e5e5-4a75-a55e-cbe13ef12823",
+"lat": 1,
+"cen": 2,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "2"
+},
+{
+"id": "f19795f9-9179-4c65-a554-2866e4659ac0",
+"lat": 1,
+"cen": 2,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "3"
+},
+{
+"id": "f24351ad-df90-4bb2-8172-671a653f589d",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "MARGINAL",
+"coleta": "2"
+},
+{
+"id": "f56847c4-bcc5-4928-adc2-cb1594076d10",
+"lat": 1,
+"cen": 1,
+"moitas": false,
+"rod": "SP 280",
+"coleta": "1"
+},
+{
+"id": "fadfd69e-1aa5-4f60-9451-676c30f23b3c",
+"lat": 0,
+"cen": 0,
+"moitas": false,
+"rod": "348",
+"coleta": "1"
+}
+]
