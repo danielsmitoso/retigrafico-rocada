@@ -15,7 +15,7 @@ from PIL import Image
 
 URL = os.environ["SUPABASE_URL"].rstrip("/")
 KEY = os.environ["SUPABASE_KEY"]
-H = {"apikey": KEY}
+H = {"apikey": KEY, "User-Agent": "Mozilla/5.0 (retigrafico-rocada dataset)", "Accept": "application/json"}
 SAIDA = "dataset"
 os.makedirs(f"{SAIDA}/fotos", exist_ok=True)
 
@@ -29,7 +29,10 @@ def pedir(url, headers=None, data=None, method=None):
 def tabela(nome):
     linhas, de = [], 0
     while True:
-        lote = json.loads(pedir(f"{URL}/rest/v1/{nome}?select=*&order=id", {"Range": f"{de}-{de + 999}"}))
+        try:
+            lote = json.loads(pedir(f"{URL}/rest/v1/{nome}?select=*&order=id", {"Range": f"{de}-{de + 999}"}))
+        except urllib.error.HTTPError as e:
+            sys.exit(f"{nome}: HTTP {e.code} {e.read()[:300]!r}")
         linhas += lote
         if len(lote) < 1000:
             return linhas
