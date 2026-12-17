@@ -1,0 +1,507 @@
+[
+ {
+  "id": "14296093-3d0d-4867-a170-13b643b8ee10",
+  "criado_em": "2026-12-12T00:26:14.338+00:00",
+  "operador": "Daniel Mitoso",
+  "equipe": "Nt",
+  "rodovia": "BR 01",
+  "sentido": "Norte",
+  "lado": "direito",
+  "km_inicial": 5,
+  "km_crescente": true,
+  "dispositivo": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Mobile/15E148 Safari/604.1",
+  "resolucao": "1080x1920",
+  "calibracao": null,
+  "encerrada_em": "2026-12-12T00:27:00.282+00:00",
+  "distancia_m": 0,
+  "total_quadros": 0,
+  "modo": "treino"
+ },
+ {
+  "id": "15a71629-5624-4188-a6bc-1736debce5bf",
+  "criado_em": "2026-12-11T12:20:49.98+00:00",
+  "operador": "Daniel Mitoso",
+  "equipe": "NT",
+  "rodovia": "MARGINAL",
+  "sentido": "Norte",
+  "lado": "direito",
+  "km_inicial": 5,
+  "km_crescente": true,
+  "dispositivo": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Mobile/15E148 Safari/604.1",
+  "resolucao": "1080x1920",
+  "calibracao": null,
+  "encerrada_em": "2026-12-11T12:21:50.247+00:00",
+  "distancia_m": 0,
+  "total_quadros": 0,
+  "modo": "treino"
+ },
+ {
+  "id": "3a865ecf-00e4-47aa-b7af-2a3ce82f557e",
+  "criado_em": "2026-12-11T18:30:17.908+00:00",
+  "operador": "Daniel Mitoso",
+  "equipe": "Nt",
+  "rodovia": "MARGINAL",
+  "sentido": "Norte",
+  "lado": "direito",
+  "km_inicial": 5,
+  "km_crescente": true,
+  "dispositivo": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Mobile/15E148 Safari/604.1",
+  "resolucao": "1080x1920",
+  "calibracao": {
+   "H": [
+    0.044370978836523224,
+    -0.427543021857362,
+    0.21507432094937906,
+    0.009525528757701057,
+    -1.1331655318341054,
+    0.7732500121106428,
+    0.007974585062240363,
+    -1.2184906639004143,
+    1
+   ],
+   "regua": null,
+   "pontos": [
+    {
+     "x": 0.21507432094937906,
+     "y": 0.7732500121106428
+    },
+    {
+     "x": 0.3804233624416541,
+     "y": 0.7862713752846
+    },
+    {
+     "x": 0.3429442463700718,
+     "y": 0.9685704597200019
+    },
+    {
+     "x": 0.38593499715806334,
+     "y": 0.9704306544591387
+    }
+   ],
+   "criada_em": "2026-12-11T18:24:12.203Z",
+   "largura_m": 4,
+   "quadro_px": {
+    "altura": 1920,
+    "largura": 1080
+   },
+   "comprimento_m": 4
+  },
+  "encerrada_em": "2026-12-11T18:33:13.814+00:00",
+  "distancia_m": 2123.377925347612,
+  "total_quadros": 106,
+  "modo": "treino"
+ },
+ {
+  "id": "4309b331-cca2-470d-b7c4-54bb9175ea70",
+  "criado_em": "2026-12-13T14:44:09.423+00:00",
+  "operador": "Daniel Mitoso",
+  "equipe": "Nt",
+  "rodovia": "SP 280",
+  "sentido": "Norte",
+  "lado": "direito",
+  "km_inicial": 30,
+  "km_crescente": true,
+  "dispositivo": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Mobile/15E148 Safari/604.1",
+  "resolucao": "1080x1920",
+  "calibracao": {
+   "H": [
+    0.044370978836523224,
+    -0.427543021857362,
+    0.21507432094937906,
+    0.009525528757701057,
+    -1.1331655318341054,
+    0.7732500121106428,
+    0.007974585062240363,
+    -1.2184906639004143,
+    1
+   ],
+   "regua": null,
+   "pontos": [
+    {
+     "x": 0.21507432094937906,
+     "y": 0.7732500121106428
+    },
+    {
+     "x": 0.3804233624416541,
+     "y": 0.7862713752846
+    },
+    {
+     "x": 0.3429442463700718,
+     "y": 0.9685704597200019
+    },
+    {
+     "x": 0.38593499715806334,
+     "y": 0.9704306544591387
+    }
+   ],
+   "criada_em": "2026-12-11T18:24:12.203Z",
+   "largura_m": 4,
+   "quadro_px": {
+    "altura": 1920,
+    "largura": 1080
+   },
+   "comprimento_m": 4
+  },
+  "encerrada_em": "2026-12-13T14:59:32.161+00:00",
+  "distancia_m": 19356.26095114792,
+  "total_quadros": 388,
+  "modo": "treino"
+ },
+ {
+  "id": "43a5a7bb-58c1-4f4d-9e2d-2599be4593ad",
+  "criado_em": "2026-12-14T11:38:29.566+00:00",
+  "operador": "Daniel Mitoso",
+  "equipe": "Nt",
+  "rodovia": "348",
+  "sentido": "Norte",
+  "lado": "direito",
+  "km_inicial": 32,
+  "km_crescente": true,
+  "dispositivo": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 LovableApp/2.0.0 LovableAppScheme/lovable",
+  "resolucao": "1080x1920",
+  "calibracao": {
+   "H": [
+    -0.051145423159822,
+    0.04450441374279978,
+    0.42868118667795513,
+    -0.0018279746594885363,
+    -0.021778656988990633,
+    0.1366194511192614,
+    -0.14096354724648644,
+    0.058135452944146085,
+    1
+   ],
+   "nota": "Refazer",
+   "regua": null,
+   "pontos": [
+    {
+     "x": 0.42868118667795513,
+     "y": 0.1366194511192614
+    },
+    {
+     "x": 0.5138178296786297,
+     "y": 0.29647780447704564
+    },
+    {
+     "x": 0.6013527621936653,
+     "y": 0.06309810902325472
+    },
+    {
+     "x": 0.49223388273916585,
+     "y": 0.04016482255635829
+    }
+   ],
+   "criada_em": "2026-12-14T11:01:50.385Z",
+   "largura_m": 4,
+   "quadro_px": {
+    "altura": 1280,
+    "largura": 720
+   },
+   "comprimento_m": 4
+  },
+  "encerrada_em": "2026-12-14T11:38:38.892+00:00",
+  "distancia_m": 55.76547376595416,
+  "total_quadros": 1,
+  "modo": "treino"
+ },
+ {
+  "id": "4eab6b36-0939-4e68-b3d9-ee9cf4ce6dae",
+  "criado_em": "2026-12-14T12:07:23.181+00:00",
+  "operador": "Daniel Mitoso",
+  "equipe": "Nt",
+  "rodovia": "348",
+  "sentido": "Norte",
+  "lado": "direito",
+  "km_inicial": 32,
+  "km_crescente": true,
+  "dispositivo": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 LovableApp/2.0.0 LovableAppScheme/lovable",
+  "resolucao": "1080x1920",
+  "calibracao": {
+   "H": [
+    -0.051145423159822,
+    0.04450441374279978,
+    0.42868118667795513,
+    -0.0018279746594885363,
+    -0.021778656988990633,
+    0.1366194511192614,
+    -0.14096354724648644,
+    0.058135452944146085,
+    1
+   ],
+   "nota": "Refazer",
+   "regua": null,
+   "pontos": [
+    {
+     "x": 0.42868118667795513,
+     "y": 0.1366194511192614
+    },
+    {
+     "x": 0.5138178296786297,
+     "y": 0.29647780447704564
+    },
+    {
+     "x": 0.6013527621936653,
+     "y": 0.06309810902325472
+    },
+    {
+     "x": 0.49223388273916585,
+     "y": 0.04016482255635829
+    }
+   ],
+   "criada_em": "2026-12-14T11:01:50.385Z",
+   "largura_m": 4,
+   "quadro_px": {
+    "altura": 1280,
+    "largura": 720
+   },
+   "comprimento_m": 4
+  },
+  "encerrada_em": "2026-12-14T12:07:40.955+00:00",
+  "distancia_m": 0,
+  "total_quadros": 0,
+  "modo": "treino"
+ },
+ {
+  "id": "59d2455c-1a7c-4fdb-b761-c2d51cb879c3",
+  "criado_em": "2026-12-13T13:50:53.098+00:00",
+  "operador": "Daniel Mitoso",
+  "equipe": "Nt",
+  "rodovia": "MARGINAL",
+  "sentido": "Norte",
+  "lado": "direito",
+  "km_inicial": 5,
+  "km_crescente": true,
+  "dispositivo": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Mobile/15E148 Safari/604.1",
+  "resolucao": "1080x1920",
+  "calibracao": {
+   "H": [
+    0.044370978836523224,
+    -0.427543021857362,
+    0.21507432094937906,
+    0.009525528757701057,
+    -1.1331655318341054,
+    0.7732500121106428,
+    0.007974585062240363,
+    -1.2184906639004143,
+    1
+   ],
+   "regua": null,
+   "pontos": [
+    {
+     "x": 0.21507432094937906,
+     "y": 0.7732500121106428
+    },
+    {
+     "x": 0.3804233624416541,
+     "y": 0.7862713752846
+    },
+    {
+     "x": 0.3429442463700718,
+     "y": 0.9685704597200019
+    },
+    {
+     "x": 0.38593499715806334,
+     "y": 0.9704306544591387
+    }
+   ],
+   "criada_em": "2026-12-11T18:24:12.203Z",
+   "largura_m": 4,
+   "quadro_px": {
+    "altura": 1920,
+    "largura": 1080
+   },
+   "comprimento_m": 4
+  },
+  "encerrada_em": null,
+  "distancia_m": 0,
+  "total_quadros": 0,
+  "modo": "treino"
+ },
+ {
+  "id": "7efa2646-29f6-4e3b-9ae9-01864363fb95",
+  "criado_em": "2026-12-13T13:47:37.164+00:00",
+  "operador": "Daniel Mitoso",
+  "equipe": "Nt",
+  "rodovia": "MARGINAL",
+  "sentido": "Norte",
+  "lado": "direito",
+  "km_inicial": 5,
+  "km_crescente": true,
+  "dispositivo": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Mobile/15E148 Safari/604.1",
+  "resolucao": "1080x1920",
+  "calibracao": {
+   "H": [
+    0.044370978836523224,
+    -0.427543021857362,
+    0.21507432094937906,
+    0.009525528757701057,
+    -1.1331655318341054,
+    0.7732500121106428,
+    0.007974585062240363,
+    -1.2184906639004143,
+    1
+   ],
+   "regua": null,
+   "pontos": [
+    {
+     "x": 0.21507432094937906,
+     "y": 0.7732500121106428
+    },
+    {
+     "x": 0.3804233624416541,
+     "y": 0.7862713752846
+    },
+    {
+     "x": 0.3429442463700718,
+     "y": 0.9685704597200019
+    },
+    {
+     "x": 0.38593499715806334,
+     "y": 0.9704306544591387
+    }
+   ],
+   "criada_em": "2026-12-11T18:24:12.203Z",
+   "largura_m": 4,
+   "quadro_px": {
+    "altura": 1920,
+    "largura": 1080
+   },
+   "comprimento_m": 4
+  },
+  "encerrada_em": null,
+  "distancia_m": 0,
+  "total_quadros": 0,
+  "modo": "treino"
+ },
+ {
+  "id": "912f807b-18ba-4277-9a89-cdff5b5a5cee",
+  "criado_em": "2026-12-14T11:02:49.568+00:00",
+  "operador": "Daniel Mitoso",
+  "equipe": "Nt",
+  "rodovia": "348",
+  "sentido": "Norte",
+  "lado": "direito",
+  "km_inicial": 32,
+  "km_crescente": true,
+  "dispositivo": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 LovableApp/2.0.0 LovableAppScheme/lovable",
+  "resolucao": "1080x1920",
+  "calibracao": {
+   "H": [
+    -0.051145423159822,
+    0.04450441374279978,
+    0.42868118667795513,
+    -0.0018279746594885363,
+    -0.021778656988990633,
+    0.1366194511192614,
+    -0.14096354724648644,
+    0.058135452944146085,
+    1
+   ],
+   "nota": "Refazer",
+   "regua": null,
+   "pontos": [
+    {
+     "x": 0.42868118667795513,
+     "y": 0.1366194511192614
+    },
+    {
+     "x": 0.5138178296786297,
+     "y": 0.29647780447704564
+    },
+    {
+     "x": 0.6013527621936653,
+     "y": 0.06309810902325472
+    },
+    {
+     "x": 0.49223388273916585,
+     "y": 0.04016482255635829
+    }
+   ],
+   "criada_em": "2026-12-14T11:01:50.385Z",
+   "largura_m": 4,
+   "quadro_px": {
+    "altura": 1280,
+    "largura": 720
+   },
+   "comprimento_m": 4
+  },
+  "encerrada_em": "2026-12-14T11:10:32.177+00:00",
+  "distancia_m": 11289.156716731763,
+  "total_quadros": 224,
+  "modo": "treino"
+ },
+ {
+  "id": "bee92282-35c1-47e4-99ec-7cc53628352c",
+  "criado_em": "2026-12-11T18:25:04.011+00:00",
+  "operador": "Daniel Mitoso",
+  "equipe": "Nt",
+  "rodovia": "MARGINAL",
+  "sentido": "Norte",
+  "lado": "direito",
+  "km_inicial": 5,
+  "km_crescente": true,
+  "dispositivo": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Mobile/15E148 Safari/604.1",
+  "resolucao": "1080x1920",
+  "calibracao": {
+   "H": [
+    0.044370978836523224,
+    -0.427543021857362,
+    0.21507432094937906,
+    0.009525528757701057,
+    -1.1331655318341054,
+    0.7732500121106428,
+    0.007974585062240363,
+    -1.2184906639004143,
+    1
+   ],
+   "regua": null,
+   "pontos": [
+    {
+     "x": 0.21507432094937906,
+     "y": 0.7732500121106428
+    },
+    {
+     "x": 0.3804233624416541,
+     "y": 0.7862713752846
+    },
+    {
+     "x": 0.3429442463700718,
+     "y": 0.9685704597200019
+    },
+    {
+     "x": 0.38593499715806334,
+     "y": 0.9704306544591387
+    }
+   ],
+   "criada_em": "2026-12-11T18:24:12.203Z",
+   "largura_m": 4,
+   "quadro_px": {
+    "altura": 1920,
+    "largura": 1080
+   },
+   "comprimento_m": 4
+  },
+  "encerrada_em": "2026-12-11T18:29:40.665+00:00",
+  "distancia_m": 1845.4482687048978,
+  "total_quadros": 93,
+  "modo": "treino"
+ },
+ {
+  "id": "dcaa66f2-4ba5-4683-9f76-0034db716fe9",
+  "criado_em": "2026-12-11T12:22:02.867+00:00",
+  "operador": "Daniel Mitoso",
+  "equipe": "NT",
+  "rodovia": "MARGINAL",
+  "sentido": "Norte",
+  "lado": "direito",
+  "km_inicial": 5,
+  "km_crescente": true,
+  "dispositivo": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Mobile/15E148 Safari/604.1",
+  "resolucao": "1080x1920",
+  "calibracao": null,
+  "encerrada_em": null,
+  "distancia_m": 0,
+  "total_quadros": 0,
+  "modo": "treino"
+ }
+]
