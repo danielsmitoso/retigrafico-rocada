@@ -80,3 +80,26 @@ describe("retigráfico AutoBAn", () => {
     expect(fracoes(resumoRodovia(m))).toEqual([0.5, 0, 0.5]);
   });
 });
+
+describe("correção do km inicial digitado", () => {
+  it("aplica o deslocamento dos marcos a toda a sessão (caso SP-280: +10,4 km)", async () => {
+    const { corrigirKmSessao } = await import("@/hooks/use-marcos");
+    // 6 fotos perto dos marcos (fim da sessão) e 2 longe deles (início), com o km digitado errado.
+    const reais = [
+      { lat: -23.422184, lon: -47.160854, est: 49.356 },
+      { lat: -23.422329, lon: -47.159405, est: 49.207 },
+      { lat: -23.422584, lon: -47.157019, est: 48.962 },
+      { lat: -23.422807, lon: -47.154052, est: 48.659 },
+      { lat: -23.422912, lon: -47.152657, est: 48.516 },
+      { lat: -23.423398, lon: -47.149824, est: 48.221 },
+      { lat: -23.482694, lon: -46.994333, est: 30.008 },
+      { lat: -23.457071, lon: -47.049821, est: 36.471 },
+    ];
+    const quadros = reais.map((r, i) => ({ id: String(i), lat: r.lat, lon: r.lon, km_estimado: r.est }));
+    const c = corrigirKmSessao(quadros, marcos, "SP 280");
+    expect(c.origem).toBe("kmz+deslocamento");
+    expect(c.deslocamento!).toBeGreaterThan(10.2);
+    expect(c.deslocamento!).toBeLessThan(10.6);
+    expect(c.km["6"]!).toBeGreaterThan(40.2); // início da sessão, sem marco por perto
+  });
+});

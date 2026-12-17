@@ -5,7 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { FotoModal } from "@/components/painel/FotoModal";
 import { MapaSessao } from "@/components/painel/MapaSessao";
 import { useFotos } from "@/hooks/use-fotos";
-import { amarrarQuadros, useMarcos } from "@/hooks/use-marcos";
+import { corrigirKmSessao, useMarcos } from "@/hooks/use-marcos";
 import { deliverFile } from "@/lib/download";
 import {
   calcularTrechos,
@@ -117,15 +117,11 @@ function Sessao() {
   const fotosEmPe = quadros.length > 0 && quadros.filter((q) => (q.altura ?? 0) > (q.largura ?? 0)).length > quadros.length / 2;
   const { rotacao, girar } = useRotacao(sessaoId, fotosEmPe ? 270 : 0);
 
-  const amarrados = useMemo(() => amarrarQuadros(quadros, marcos, sessao.rodovia), [quadros, marcos, sessao.rodovia]);
-  const comKmz = quadros.filter((q) => amarrados[q.id]).length;
-  const usarKmz = quadros.length > 0 && comKmz >= quadros.length * 0.5;
-  const kmDe = useCallback(
-    (q: (typeof quadros)[number]) => (usarKmz ? (amarrados[q.id]?.km ?? null) : q.km_estimado),
-    [usarKmz, amarrados],
-  );
+  const correcao = useMemo(() => corrigirKmSessao(quadros, marcos, sessao.rodovia), [quadros, marcos, sessao.rodovia]);
+  const usarKmz = correcao.origem !== "estimado";
+  const kmDe = useCallback((q: (typeof quadros)[number]) => correcao.km[q.id] ?? null, [correcao]);
   const textoKm = (q: (typeof quadros)[number]) =>
-    usarKmz && amarrados[q.id] ? `km ${formatarKm(amarrados[q.id]!.km)}` : `km ${formatarKm(q.km_estimado)} (estimado)`;
+    usarKmz ? `km ${formatarKm(correcao.km[q.id])}` : `km ${formatarKm(q.km_estimado)} (estimado)`;
 
   const { agrupar } = Route.useSearch();
   const tamanho = agrupar === 500 ? 500 : 100;
@@ -206,9 +202,11 @@ function Sessao() {
           <p className={`mt-1 text-sm font-semibold ${usarKmz ? "text-green-700" : "text-amber-700"}`}>
             {marcos == null
               ? "Carregando marcos de km…"
-              : usarKmz
-                ? `Km pelos marcos do KMZ (${comKmz} de ${quadros.length} fotos amarradas).`
-                : "Fora dos marcos do KMZ: usando o km estimado pelo odômetro (pode ter erro acumulado)."}
+              : correcao.origem === "kmz+deslocamento"
+                ? `Km corrigido pelos marcos do KMZ: o km inicial digitado estava ${Math.abs(correcao.deslocamento!).toFixed(2).replace(".", ",")} km ${correcao.deslocamento! > 0 ? "abaixo" : "acima"} do real (${correcao.amarrados} fotos junto a marcos).`
+                : correcao.origem === "kmz"
+                  ? `Km pelos marcos do KMZ (${correcao.amarrados} de ${quadros.length} fotos).`
+                  : "Fora dos marcos do KMZ: usando o km estimado pelo odômetro (pode ter erro acumulado)."}
           </p>
         </div>
         <Link to="/painel" className={VOLTAR}>

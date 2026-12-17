@@ -2,7 +2,7 @@ import { useQuery, useSuspenseQuery } from "@tanstack/react-query";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 
-import { amarrarQuadros, useMarcos } from "@/hooks/use-marcos";
+import { corrigirKmSessao, useMarcos } from "@/hooks/use-marcos";
 import { deliverFile } from "@/lib/download";
 import { COR_NIVEL } from "@/modulos/classificacao";
 import { chaveRodovia } from "@/modulos/marcos";
@@ -72,13 +72,13 @@ function Retigrafico() {
       const lista: ColetaRetigrafico[] = [];
       for (const s of sessoes) {
         const quadros = await buscarQuadros(s.id);
-        const km = amarrarQuadros(quadros, marcos, s.rodovia);
+        const km = corrigirKmSessao(quadros, marcos, s.rodovia).km;
         lista.push({
           sessao: s,
           quadros: quadros.map((q) => ({
             id: q.id,
             sessao_id: q.sessao_id,
-            km: km[q.id]?.km ?? null,
+            km: km[q.id] ?? null,
             nivel_operador: q.nivel_operador,
             moitas: q.moitas,
           })),
